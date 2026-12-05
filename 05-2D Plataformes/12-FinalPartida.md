@@ -72,7 +72,7 @@ public class LevelFinish : MonoBehaviour
 }
 ```
 
-1. A Goal, assigna **Player**, **Player Damage**, **Completed UI = LevelCompleted**, **Objective Text = ObjectiveText** i **Required Coins = 5**.
+1. A Goal, assigna **Player**, **Player Damage**, **Completed UI = LevelCompleted** (el panell pare, no el seu fill LevelCompletedText), **Objective Text = ObjectiveText** i **Required Coins = 5**.
 2. Al botó de LevelCompleted, afegeix una entrada a **On Click ()**, arrossega **Goal** i escull **LevelFinish > Restart()**.
 3. Conserva l'EventSystem amb **Input System UI Input Module** i les accions de UI independents del PlayerInput, com al capítol 08.
 4. Desa Level01 i comprova que està marcada a **File > Build Profiles > Scene List**.
@@ -93,5 +93,6 @@ El trigger comprova el jugador, la vida i el comptador. Entrar-hi abans de tenir
 
 - Si la bandera és una paret, activa **Is Trigger** al Box Collider 2D de Goal.
 - Si mai guanyes, comprova les referències de Goal i que el nombre de monedes coincideixi amb Required Coins.
+- Si en prémer Play ja es veuen la capa fosca i el botó **Tornar a jugar**, Completed UI apunta al text LevelCompletedText i no al panell LevelCompleted. Fes clic al camp per veure quin objecte ressalta la Hierarchy, arrossega-hi el panell i deixa'l desactivat.
 - Si el botó no funciona, comprova On Click, EventSystem, Graphic Raycaster i la llista d'escenes.
 - No posis LevelFinish dins de LevelCompleted: un panell desactivat no rep els callbacks de la meta.
