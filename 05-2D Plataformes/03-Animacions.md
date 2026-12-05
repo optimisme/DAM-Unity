@@ -59,14 +59,14 @@ Cal definir les diferents animacions del personatge.
 
 ### PlayerJump
 
-A la secció d'animacions, crea un nou clip anomenat **"PlayerJump"**.
+Amb **Player** seleccionat a Hierarchy, obre el desplegable de clips de la finestra Animation (on ara diu PlayerIdle), tria **Create New Clip...** i anomena'l **"PlayerJump"**. Si Player no està seleccionat, la finestra no mostra els seus clips.
 
 <center>
 <img src="./assets/animations-newclip.png" style="width: 90%; max-width: 400px">
 </center>
 <br/>
 
-Desa'l a la carpeta **Animations**. El clip apareix al costat de PlayerIdle.
+Desa'l a la carpeta **Animations**. El clip apareix al costat de PlayerIdle. Es diu igual que l'script PlayerJump del capítol anterior, però són recursos diferents: el clip és a Assets/Animations i l'script a Assets/Scripts.
 
 <center>
 <img src="./assets/animations-playerjump.png" alt="Finestra Project amb el clip PlayerJump a Assets/Animations" style="width: 90%; max-width: 450px">
@@ -82,7 +82,7 @@ Desactiva **Loop Time** al clip PlayerJump. En acabar, conserva l’última post
 
 ### PlayerFall
 
-A la secció d'animacions, crea un nou clip anomenat **"PlayerFall"**. Desa'l a la carpeta **Animations**. El clip apareix al costat de PlayerIdle.
+De la mateixa manera, crea un nou clip anomenat **"PlayerFall"**. Desa'l a la carpeta **Animations**. El clip apareix al costat de PlayerIdle.
 
 Posa-hi el següent sprite:
 
@@ -90,7 +90,7 @@ Posa-hi el següent sprite:
 
 ### PlayerRun
 
-A la secció d'animacions, crea un nou clip anomenat **"PlayerRun"**. Desa'l a la carpeta **Animations**. El clip apareix al costat de PlayerIdle.
+De la mateixa manera, crea un nou clip anomenat **"PlayerRun"**. Desa'l a la carpeta **Animations**. El clip apareix al costat de PlayerIdle.
 
 Posa-hi els següents sprites:
 
@@ -99,6 +99,8 @@ Posa-hi els següents sprites:
 - "Run 2" a la posició 0:15
 - "Run 3" a la posició 0:22
 - "Run 3" a la posició 0:30
+
+Run 3 hi és dues vegades expressament: l'última clau marca on acaba el clip i fa que Run 3 duri tant com els altres fotogrames.
 
 Acobla la pestanya Animation al costat de Project i Console, o tanca-la.
 

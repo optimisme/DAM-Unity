@@ -12,7 +12,7 @@ El crearem arrossegant un **Sprite** de personatge a l'escena. Busca l'asset **"
 
 *Assets > Simple 2D Platformer BE2 > Sprites > Player > Idle 0*
 
-Arrossega'l a sobre del terreny Ground i anomena'l **Player**. Per al nivell de comprovació, posa **Position = (-6, -1.5, 0)** i **Scale = (1, 1, 1)**. Al full Player conserva **PPU = 16**; a Sprite Renderer posa **Order in Layer = 10**.
+Arrossega'l a la vista **Scene**, damunt del terra pintat, i anomena'l **Player**. A Hierarchy ha de quedar a l'arrel de l'escena, al mateix nivell que Grid i Main Camera: no el deixis anar sobre Grid ni Ground, perquè en quedaria fill. Per al nivell de comprovació, posa **Position = (-6, -1.5, 0)** i **Scale = (1, 1, 1)**. Al full Player conserva **PPU = 16**; a Sprite Renderer posa **Order in Layer = 10**.
 
 <center>
 <img src="./assets/player-new.png" style="width: 90%; max-width: 400px">
@@ -24,7 +24,7 @@ Afegeix-li dos components:
 - Un component de tipus **BoxCollider2D**.
 - Un component de tipus **Rigidbody2D**.
 
-Per tal d'evitar que el personatge giri amb la física, defineix:
+Al **Rigidbody2D**, defineix:
 
 - Body Type: Dynamic
 - Mass: 1

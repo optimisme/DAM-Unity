@@ -26,8 +26,6 @@ Deixa **Is Trigger desactivat**: en aquest exemple la trampa és sòlida i utili
 </center>
 <br/>
 
-Per al nivell de comprovació, posa tres Spike a **(12.5, -1.5)**, **(13.5, -1.5)** i **(14.5, -1.5)**. Mantén PPU = 16 i Scale u. Queden al terra central: es poden superar passant per la tercera plataforma i saltant cap a la dreta. No tapis l'única ruta possible amb una paret de trampes.
-
 ## Etiquetar objectes com a trampes
 
 Necessitem *etiquetar* els objectes que fan mal amb un **Tag**. Selecciona **Spike** i, a l'Inspector, obre el desplegable **Tag > Add Tag...**.
@@ -50,6 +48,16 @@ Torna a seleccionar **Spike** i escull **Tag = Damage**.
 <img src="./assets/traps-damagetag.png" style="width: 90%; max-width: 600px">
 </center>
 <br/>
+
+## Col·locar les trampes
+
+Fes-ho després de posar el collider i el Tag: així totes les còpies fan mal. Si dupliques Spike abans d'etiquetar-lo, les còpies queden sense Tag i no treuen vida.
+
+1. Arrossega **Spike** de Hierarchy a **Assets/Prefabs**, com has fet amb Coin.
+2. Crea un objecte buit **Spikes**, amb Position zero i Scale u, i posa-hi tres instàncies del prefab (la que ja tens i dues més).
+3. Per al nivell de comprovació, posa-les a **(12.5, -1.5)**, **(13.5, -1.5)** i **(14.5, -1.5)**. Mantén PPU = 16 i Scale u.
+
+Queden al terra central: es poden superar passant per la tercera plataforma i saltant cap a la dreta. No tapis l'única ruta possible amb una paret de trampes.
 
 ## Script complet
 
@@ -131,6 +139,6 @@ En tocar la trampa, el jugador perd vida i fa un flash vermell.
 
 ## Errors habituals
 
-- Revisa el Tag Damage, que és diferent de la Layer Jumpable.
+- Revisa el Tag Damage, que és diferent de la Layer Jumpable. Si només fa mal una de les trampes, les altres no tenen el Tag: comprova-les una per una o posa'l al prefab.
 - Si no hi ha dany, comprova Is Trigger desactivat i que Player tingui Rigidbody2D.
 - Si el contorn no encaixa, ajusta Edit Collider o la forma física a Sprite Editor.

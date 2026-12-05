@@ -12,11 +12,25 @@ La bandera fa una unitat i té la base a Y = -2. El trigger és més alt, del Y 
 
 ## 2. Objectiu i pantalla de victòria
 
-1. Dins de Canvas, crea **Text - TextMeshPro** anomenat **ObjectiveText**. Escull el preset **top / center** amb Alt+Shift / Option+Shift. Posa **Pos X = 0**, **Pos Y = -88**, **Width = 900**, **Height = 48**, **Font Size = 24**, color **172B4D**, alineació centrada i Raycast Target desactivat. El codi n'actualitzarà el text.
-2. Duplica el panell **GameOver** i anomena la còpia **LevelCompleted**. Deixa'l com a últim fill del Canvas.
+1. Dins de Canvas, crea **Text - TextMeshPro** anomenat **ObjectiveText**. Escull el preset **top / center** amb Alt+Shift / Option+Shift. Posa **Pos X = 0**, **Pos Y = -88**, **Width = 900**, **Height = 48**, **Font Size = 24**, color **172B4D**, alineació centrada i Raycast Target desactivat. El codi n'actualitzarà el text. A Hierarchy, arrossega'l just a sota de CoinsNumber, per damunt de GameOver: si queda després dels panells, es dibuixarà sobre les pantalles de derrota i de victòria.
+2. Duplica el panell **GameOver** i anomena la còpia **LevelCompleted**. Arrossega'l fins que sigui l'últim fill del Canvas. Si GameOver estava desactivat, la còpia també ho està: activa-la per editar-la.
 3. Canvia el nom del fill GameOverText a **LevelCompletedText**, el seu text a **Nivell completat!** i posa **Font Size = 48**. El botó continua dient **Tornar a jugar**.
 4. Al botó de la còpia, elimina l'entrada heretada d'**On Click ()**. La connectarem al nou controlador. No canviïs el botó del panell GameOver original.
 5. Deixa LevelCompleted desactivat quan acabis d'editar-lo. El codi també l'amaga a Awake.
+
+```text
+Canvas
+    HealthBar
+        HealthFill
+    CoinsNumber
+    ObjectiveText
+    GameOver
+        GameOverText
+        ResetButton
+    LevelCompleted
+        LevelCompletedText
+        ResetButton
+```
 
 ## 3. Controlador de la meta
 

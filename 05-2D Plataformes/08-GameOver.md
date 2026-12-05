@@ -61,7 +61,7 @@ public class GameOverController : MonoBehaviour
     }
 }
 ```
-1. Assigna **Player** i **Player Damage** amb l'objecte Player, i **Game Over UI** amb el panell GameOver.
+1. Assigna **Player** i **Player Damage** amb l'objecte Player, i **Game Over UI** amb el panell GameOver (el pare, no el seu fill GameOverText).
 2. Posa **Game Over Height = -25**. Si el nivell és més baix, adapta aquest límit: és una coordenada del món, no de pantalla.
 3. Selecciona ResetButton. A **Button > On Click ()**, prem **+**, arrossega **GameManager** al camp de l'objecte i escull **GameOverController > ResetScene()**.
 4. Selecciona EventSystem i comprova que té el component **Input System UI Input Module** amb **Actions Asset = DefaultInputActions**. Unity el crea així en fer el Canvas.
@@ -101,5 +101,5 @@ La derrota apareix tant en perdre tota la vida com en caure al buit, i el botó 
 ## Errors habituals
 
 - Si el botó no respon, revisa EventSystem, el seu mòdul, Graphic Raycaster i On Click.
-- Si la pantalla es veu des del principi, revisa que GameManager estigui actiu i tingui Game Over UI assignat.
-- Si falla LoadScene, revisa la llista d’escenes del perfil actiu.
+- Si la pantalla es veu des del principi, revisa que GameManager estigui actiu i tingui Game Over UI assignat. Si només desapareix el text i queden el fons fosc i el botó, Game Over UI apunta a GameOverText i no al panell GameOver.
+- Si falla LoadScene, revisa la llista d’escenes del perfil actiu: hi ha de ser l'escena que tens oberta, no només una altra com SampleScene.

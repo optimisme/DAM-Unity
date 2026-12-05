@@ -21,7 +21,7 @@ El pack conté:
 
 | Carpeta | Contingut |
 |---|---|
-| Textures | Mountains.png, Clouds.png, Forest.png i Foreground.png, (núvols, bosc i primer pla amb transparència) |
+| Textures | Mountains.png, Clouds.png, Forest.png i Foreground.png (núvols, bosc i primer pla amb transparència) |
 | Scripts | ParallaxTilemapLayer.cs, que mou i repeteix les capes |
 | Editor | ParallaxTilesBuilder.cs, que prepara els sprites, tiles i prefab |
 
@@ -59,7 +59,7 @@ Per editar el dibuix amb el pinzell, crea una **Tile Palette** com al capítol 0
 
 ## 3. Posar les capes a l'escena
 
-1. Arrossega **Generated/Parallax.prefab** a Hierarchy, al nivell principal de l'escena. No el posis dins de Player ni de Main Camera.
+1. Arrossega **Generated/Parallax.prefab** a Hierarchy, al nivell principal de l'escena. No el posis dins de Player ni de Main Camera. Fes servir el prefab tal com és: no reconstrueixis les capes a mà ni en canviïs la jerarquia.
 2. Deixa el pare **Parallax** a Position `(0, 0, 0)`, Rotation `(0, 0, 0)` i Scale `(1, 1, 1)`.
 3. Desplega'l. Cada capa té un **Grid** i un fill **Tiles**, amb **Tilemap** i **Tilemap Renderer**.
 4. A cada capa, assigna **Main Camera** al camp **Target Camera**. Si el deixes buit, l'script busca la càmera amb el tag MainCamera.
@@ -261,6 +261,7 @@ L'script guarda les posicions inicials. A cada fotograma calcula quant s'ha mogu
 
 ## Errors habituals
 
+- **Error vermell «Assigna una càmera ortogràfica i un Tilemap fill d'aquest Grid»:** fes clic al missatge a Console i Unity ressaltarà la capa que falla. Aquell objecte ha de tenir un component Grid, **Source** ha d'apuntar al seu fill Tiles i Main Camera ha de ser Orthographic. Passa si es mou l'script a un altre objecte o es refà la capa a mà.
 - **Es veuen buits:** comprova Block Width Cells = 12, Source, Scale = 1 i que el bloc comença a la columna 0.
 - **Tot es mou igual:** revisa Depth de cada capa; l'ordre de dibuix no canvia la velocitat.
 - **El bosc tapa el jugador:** comprova Sorting Layer i Order in Layer.

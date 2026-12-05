@@ -45,7 +45,7 @@ Canvas
 EventSystem
 ```
 
-## Script UIHUD.cs
+## UIHUD.cs
 
 Crea **UIHUD.cs**, copia el codi complet i afegeix-lo a Canvas. No anomenis la classe Canvas: Unity ja té un component amb aquest nom.
 

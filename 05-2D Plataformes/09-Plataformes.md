@@ -4,7 +4,7 @@
 
 Una plataforma mòbil és una superfície que es desplaça entre punts del món. El terreny fix continua sent un Tilemap. Per a una plataforma rectangular petita, tres sprites i un sol BoxCollider2D són suficients; no cal convertir totes les peces del joc en Tilemaps.
 
-Crea un objecte buit amb **"Create Empty"** a l'escena i anomena'l **"Platform"**.
+Crea un objecte buit amb **"Create Empty"** a l'arrel de l'escena i anomena'l **"Platform"**. Unity el pot crear al punt on mira la vista Scene: posa **Position = (0, 0, 0)** abans de continuar.
 
 Dins de l'objecte **Platform**, crea dos objectes més:
 
@@ -28,7 +28,7 @@ Desplega el full **"Platforms"** amb la fletxa per veure'n els sprites.
 
 **Important!** No et confonguis amb els Tiles!
 
-Arrosega els sprites [Single Left, Single, Single Right] a l'escena. I mou-los dins de l'objecte **Platform > Sprites**.
+Arrossega els sprites [Single Left, Single, Single Right] a l'escena. I mou-los dins de l'objecte **Platform > Sprites**.
 
 <center>
 <img src="./assets/plataformes-platformshierarchy.png" style="width: 90%; max-width: 400px">
@@ -108,9 +108,9 @@ Al nivell de comprovació:
 </center>
 <br/>
 
-## Script Platform.cs
+## Platform.cs
 
-Afegeix aquest component a **Platform**, el pare que conté Sprites i Waypoints:
+Crea **Platform.cs** a Assets/Scripts, copia aquest codi complet i afegeix-lo a **Platform**, el pare que conté Sprites i Waypoints:
 
 ```csharp
 using UnityEngine;
@@ -169,7 +169,7 @@ public class Platform : MonoBehaviour
 1. Assigna el **Rigidbody2D de Sprites** al camp **Platform Body**.
 2. A **Points**, posa Size `3` i arrossega Point0, Point1 i Point2 en aquest ordre.
 3. Posa **Speed = 2** i **Wait At Point = 0**. En començar, la plataforma es col·loca a Point0 i recorre els punts d'anada i tornada.
-4. Els waypoints han de ser germans de Sprites, no fills seus: si es moguessin amb la plataforma, el destí també fugiria.
+4. Els waypoints han de ser dins de **Platform > Waypoints**, germans de Sprites i no fills seus: si es moguessin amb la plataforma, el destí també fugiria.
 
 Movem el cos cinemàtic amb **MovePosition** a FixedUpdate. **SurfaceVelocity** és el desplaçament previst durant aquest pas dividit pel temps del pas. L'ordre `-200` el calcula abans de PlayerJump (`-100`) i Player (ordre normal).
 

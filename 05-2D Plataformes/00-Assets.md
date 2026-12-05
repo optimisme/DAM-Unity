@@ -25,7 +25,7 @@ Aquest bloc construeix **un únic joc de manera progressiva**, dins de l'escena 
 
 El pack de decoració del capítol 10 es descarrega des del mateix tutorial.
 
-Quan s'indica «substitueix l'script», reemplaça tot el contingut del fitxer; no afegeixis una segona classe ni dupliquis mètodes. Desa cada fitxer i espera que Unity acabi de compilar. Fes els canvis amb **Play aturat** i desa l'escena després de cada tutorial.
+Quan s'indica «substitueix l'script», reemplaça tot el contingut del fitxer; no afegeixis una segona classe ni dupliquis mètodes. Cada script és un fitxer dins d'**Assets/Scripts** que es diu exactament com la seva classe: `Coin.cs` per a `class Coin`, sense espais ni paraules afegides. Desa cada fitxer i espera que Unity acabi de compilar. Fes els canvis amb **Play aturat** i desa l'escena després de cada tutorial.
 
 
 Les captures del nivell fan servir els sprites originals de **Simple 2D Platformer BE2**: el personatge, les rajoles de terra, les monedes i les trampes del mateix paquet que importarem.
@@ -36,7 +36,7 @@ A Unity Hub, crea un projecte nou amb la plantilla **Universal 2D** i anomena'l 
 
 ## Carpetes
 
-A la finestra **Project**, dins d'**Assets**, crea aquestes carpetes amb clic dret > **Create > Folder**. La plantilla ja porta **Scenes**.
+A la finestra **Project**, dins d'**Assets**, hi ha d'haver aquestes carpetes. Crea les que faltin amb clic dret > **Create > Folder**; la plantilla ja porta **Scenes**.
 
 - Animations
 - Sprites
@@ -104,9 +104,10 @@ Ara ja hi ha els assets dins el projecte i els podem utilitzar.
 
 ## Preparar l'escena i els sprites
 
-1. La plantilla obre l'escena **SampleScene**. A Project, ves a **Assets/Scenes**, fes clic dret a SampleScene > **Rename** i anomena-la **Level01**.
+1. La plantilla obre l'escena **SampleScene**. A Project, ves a **Assets/Scenes**, fes clic dret a SampleScene > **Rename** i anomena-la **Level01**. Tot el bloc treballa en aquesta única escena, desada a **Assets/Scenes**: no en creïs cap altra amb File > New Scene ni la desis amb un altre nom o en una altra carpeta.
 2. Selecciona **Main Camera**. Comprova **Projection = Orthographic**, **Size = 5**, **Position = (0, 0, -10)** i **Rotation = (0, 0, 0)**. Orthographic fa que la mida dels sprites no depengui de la distància a la càmera.
 3. Si utilitzes materials **Sprite-Lit-Default** de Universal 2D, conserva la **Global Light 2D**. Sense llum, aquests sprites poden quedar foscos. Els materials Sprite-Unlit no necessiten aquesta llum.
+
 Els fulls de sprites del paquet (Player, Platforms, Coins, Objects i Enemy) ja vénen preparats per a pixel art:
 
 | Propietat | Valor | Per què |

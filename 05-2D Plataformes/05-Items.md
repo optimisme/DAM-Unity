@@ -39,14 +39,14 @@ Activa **Loop Time** al clip CoinRotation.
 
 Afegeix un component **Circle Collider 2D** a l'objecte **Coin**.
 
-Activa l'opció **Is Trigger** del Circle Collider 2D.
+Activa l'opció **Is Trigger** del Circle Collider 2D i posa **Radius = 0.3** i **Offset = (0, 0)**. Fes-ho ara, abans de crear el prefab, perquè totes les monedes ho heretin.
 
 <center>
 <img src="./assets/items-coincollider.png" style="width: 90%; max-width: 600px">
 </center>
 <br/>
 
-## Script Coin.cs
+## Coin.cs
 
 El Player del tutorial ja té `coins` i `AddCoin()`. Crea **Coin.cs** (singular), copia aquest codi complet i afegeix-lo a Coin:
 
@@ -94,11 +94,12 @@ Esborra de l'escena la Coin original. Després arrossega el prefab **Coin** des 
 </center>
 <br/>
 
-Per al nivell de comprovació, posa les cinc monedes a **(-8, -1.3)**, **(-3, 0.65)**, **(3, 2.65)**, **(11, 0.65)** i **(24, -1.3)**, totes amb Z = 0. Deixa Coins a posició zero i escala u. Al full Coins conserva PPU = 16 i ajusta CircleCollider2D a **Radius = 0.3**, Offset zero. Les monedes sobre plataformes queden una mica per damunt de la superfície perquè les puguis recollir caminant-hi.
+Per al nivell de comprovació, posa les cinc monedes a **(-8, -1.3)**, **(-3, 0.65)**, **(3, 2.65)**, **(11, 0.65)** i **(24, -1.3)**, totes amb Z = 0. Deixa Coins a posició zero i escala u. Al full Coins conserva PPU = 16. Les monedes sobre plataformes queden una mica per damunt de la superfície perquè les puguis recollir caminant-hi.
 
 Comprova que pots recollir-les totes abans d'afegir trampes. No posis una moneda fora de l'abast del salt.
 
 `Destroy` elimina l’objecte recollit al final del cicle d’actualització. El booleà `collected` i la desactivació del collider eviten comptar-lo dues vegades abans de l’eliminació.
+
 ## Comprovar el resultat
 
 Cada moneda desapareix una sola vegada i incrementa el comptador.
