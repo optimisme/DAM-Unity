@@ -8,6 +8,11 @@
 2. Anomena'l **Goal**. Posa **Position = (28, -1.5, 0)**, Rotation zero i Scale u. A Sprite Renderer, posa **Order in Layer = 30**.
 3. Afegeix **Box Collider 2D**, amb **Size = (1, 2)**, **Offset = (0, 0.5)** i **Is Trigger activat**. No hi afegeixis Rigidbody2D: el jugador ja en porta un.
 
+<center>
+<img src="./assets/final-goal.png" alt="Goal a Scene amb el trigger del Box Collider 2D més alt que la bandera, i els valors a l'Inspector" style="width: 90%; max-width: 700px">
+</center>
+<br/>
+
 La bandera fa una unitat i té la base a Y = -2. El trigger és més alt, del Y = -2 al Y = 0, perquè el jugador l'activi encara que hi arribi saltant. La bandera no bloqueja el pas. La moneda de X = 24 s'ha de recollir abans d'arribar-hi.
 
 ## 2. Objectiu i pantalla de victòria
@@ -31,6 +36,13 @@ Canvas
         LevelCompletedText
         ResetButton
 ```
+
+A Hierarchy, LevelCompleted i els seus fills es veuen en gris perquè el panell està desactivat:
+
+<center>
+<img src="./assets/final-canvas.png" alt="Hierarchy amb l'ordre dels fills del Canvas i l'Inspector de Goal amb les referències de Level Finish" style="width: 90%; max-width: 600px">
+</center>
+<br/>
 
 ## 3. Controlador de la meta
 
@@ -100,6 +112,12 @@ El trigger comprova el jugador, la vida i el comptador. Entrar-hi abans de tenir
 3. Supera el primer forat, puja a la tercera plataforma i recull la seva moneda. Salta per damunt de les trampes cap al terra central dret.
 4. Supera el segon forat i recull la cinquena moneda a X = 24. Pots provar la plataforma mòbil abans d'anar a la meta.
 5. Arriba a la bandera a X = 28. Han d'aparèixer **Nivell completat!** i el botó **Tornar a jugar**. A/D i Espai no han de moure el personatge.
+
+<center>
+<img src="./assets/final-victoria.png" alt="Pantalla Nivell completat! amb cinc monedes, tota la vida i el botó Tornar a jugar" style="width: 90%; max-width: 700px">
+</center>
+<br/>
+
 6. Prem el botó: han de tornar vida 100, monedes 0, les monedes del nivell i els controls.
 7. Comprova també la derrota per trampa i per caiguda. Cap d'aquests casos ha d'activar LevelCompleted.
 

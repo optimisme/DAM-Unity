@@ -13,7 +13,7 @@ Als *"Assets"*, des de la carpeta:
 Desplega **Objects** i arrossega **Spike** cap a l'escena.
 
 <center>
-<img src="./assets/traps-add.png" style="width: 90%; max-width: 600px">
+<img src="./assets/traps-add.png" alt="Spike acabat d'arrossegar a l'escena, encara sense collider" style="width: 90%; max-width: 600px">
 </center>
 <br/>
 

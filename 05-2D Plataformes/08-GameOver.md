@@ -84,15 +84,14 @@ Abans de carregar l'escena restablim el temps a `1`. El HUD i la vida es reinici
 
 El reinici carrega l'escena pel seu índex de compilació; una escena que no està inclosa no té un índex vàlid.
 
-<center>
-<img src="./assets/revisio-gameover.png" alt="Pantalla de Game Over amb botó per tornar a jugar" style="width: 90%; max-width: 700px">
-</center>
-<br/>
-
-
 ## Comprovar el resultat
 
-La derrota apareix tant en perdre tota la vida com en caure al buit, i el botó reinicia la partida.
+La derrota apareix tant en perdre tota la vida com en caure al buit, i el botó reinicia la partida. Amb la vida a zero, la barra queda buida i la capa fosca cobreix el nivell:
+
+<center>
+<img src="./assets/revisio-gameover.png" alt="Game Over després de quedar-se sense vida sobre les trampes: barra buida, capa fosca i botó Tornar a jugar" style="width: 90%; max-width: 700px">
+</center>
+<br/>
 
 1. Mor tocant una trampa. Prova A/D i Espai: el jugador no ha de respondre.
 2. Prem Tornar a jugar: vida i monedes tornen a l’inici i el joc es mou.

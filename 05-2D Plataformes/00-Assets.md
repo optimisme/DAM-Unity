@@ -81,10 +81,10 @@ Un cop descarregat, prem **Import** per afegir-lo al projecte.
 </center>
 <br/>
 
-Si Unity proposa canvis de paquets, comprova què actualitzarà. Aquest tutorial fa servir les versions compatibles amb Unity 6.6; no cal actualitzar tots els paquets per importar sprites.
+Si Unity avisa que el paquet té dependències de Package Manager, prem **Skip**. La plantilla Universal 2D ja porta les versions compatibles amb Unity 6.6 i els sprites s'importen igualment; **Install/Upgrade** canviaria paquets que el tutorial no necessita.
 
 <center>
-<img src="./assets/assetstore-upgrade.png" style="width: 90%; max-width: 400px">
+<img src="./assets/assetstore-upgrade.png" alt="Avís de dependències del paquet amb els botons Skip i Install/Upgrade" style="width: 90%; max-width: 400px">
 </center>
 
 A la finestra **Import Unity Package** pots escollir què importes. En aquest cas, deixa-ho tot marcat i prem **Import**.

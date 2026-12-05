@@ -20,7 +20,7 @@ Consulta l'[ordre de treball](./00-Assets.md) per seguir els tutorials. Tots con
 | ParallaxTilemapLayer | Moure i repetir Tilemaps decoratius segons la profunditat |
 
 <center>
-<img src="./assets/tecniques-joc-parallax.png" alt="Recorregut completat a Unity amb cinc monedes i tota la vida" style="width: 95%; max-width: 1000px">
+<img src="./assets/final-victoria.png" alt="Recorregut completat: cinc monedes, tota la vida i la pantalla Nivell completat!" style="width: 95%; max-width: 1000px">
 </center>
 <br/>
 

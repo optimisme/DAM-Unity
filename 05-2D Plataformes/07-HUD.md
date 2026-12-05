@@ -32,7 +32,7 @@ No utilitzem Scale per definir la mida. **Width/Height** defineixen el rectangle
 ## Comptador de monedes
 
 1. Selecciona Canvas i crea **UI (Canvas) > Text - TextMeshPro**, anomenat **CoinsNumber**.
-2. Si apareix TMP Importer, prem **Import TMP Essentials** i espera que acabi. No cal importar Examples & Extras.
+2. Si apareix TMP Importer, prem **Import TMP Essentials** i espera que acabi. No cal importar Examples & Extras. Si Unity mostra l'avís **Unofficial Unity source**, prem **Import Anyway**: el paquet ve del mateix editor.
 3. Escull **top / right** amb Alt+Shift o Option+Shift. Posa **Pos X = -24**, **Pos Y = -24**, **Width = 300**, **Height = 48**, **Scale = (1, 1, 1)**.
 4. Escriu **Monedes: 0**, posa **Font Size = 32**, **Auto Size desactivat**, color blanc i alineació a la dreta i al mig vertical. Tria un color que contrasti amb el teu fons.
 5. A Extra Settings del text, desactiva **Raycast Target**.

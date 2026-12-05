@@ -31,7 +31,7 @@ Desplega el full **"Platforms"** amb la fletxa per veure'n els sprites.
 Arrossega els sprites [Single Left, Single, Single Right] a l'escena. I mou-los dins de l'objecte **Platform > Sprites**.
 
 <center>
-<img src="./assets/plataformes-platformshierarchy.png" style="width: 90%; max-width: 400px">
+<img src="./assets/plataformes-platformshierarchy.png" alt="Hierarchy amb Single Left, Single i Single Right dins de Platform > Sprites" style="width: 90%; max-width: 400px">
 </center>
 <br/>
 
@@ -47,7 +47,7 @@ Defineix les següents posicions:
 De manera que quedin de costat.
 
 <center>
-<img src="./assets/plataformes-platformsalign.png" style="width: 90%; max-width: 400px">
+<img src="./assets/plataformes-platformsalign.png" alt="Els tres sprites de costat; Single Right seleccionat amb Position X = 1" style="width: 90%; max-width: 400px">
 </center>
 <br/>
 
@@ -63,7 +63,7 @@ Selecciona l'objecte **"Sprites"** i, a dalt de l'Inspector, posa **Layer = Jump
 Afegeix un component **Box Collider 2D** a l'objecte **"Sprites"**. Posa **Size = (3, 1)** i **Offset = (0, 0)**, o ajusta la caixa a la mida dels sprites amb el botó **Edit Collider**. Deixa **Is Trigger** desactivat.
 
 <center>
-<img src="./assets/plataformes-editcollider.png" style="width: 90%; max-width: 400px">
+<img src="./assets/plataformes-editcollider.png" alt="Box Collider 2D de Sprites amb Size (3, 1) cobrint els tres sprites" style="width: 90%; max-width: 400px">
 </center>
 <br/>
 
@@ -73,7 +73,7 @@ Afegeix un component **Rigidbody 2D** a l'objecte **"Sprites"**. I posa:
 - **Interpolate**: Interpolate
 
 <center>
-<img src="./assets/plataformes-kinematic.png" style="width: 90%; max-width: 400px">
+<img src="./assets/plataformes-kinematic.png" alt="Rigidbody 2D de Sprites amb Body Type Kinematic i Interpolate" style="width: 90%; max-width: 400px">
 </center>
 <br/>
 
@@ -86,7 +86,7 @@ Defineix tres elements buits *(Create Empty)* dins de l'objecte **Waypoints**. I
 Un objecte buit no es veu a Scene. Per localitzar els punts, selecciona'ls i, a l'Inspector, fes clic a la icona del cub que hi ha a l'esquerra del nom i tria una etiqueta de color. És només una ajuda de l'editor: no apareix en el joc.
 
 <center>
-<img src="./assets/plataformes-pointshierarchy.png" style="width: 90%; max-width: 400px">
+<img src="./assets/plataformes-pointshierarchy.png" alt="Point0, Point1 i Point2 dins de Waypoints, amb etiquetes de color a Scene" style="width: 90%; max-width: 400px">
 </center>
 <br/>
 
@@ -102,11 +102,6 @@ Al nivell de comprovació:
 - Point1 Y: -0.5
 - Point2 X: 26
 - Point2 Y: 0.5
-
-<center>
-<img src="./assets/revisio-plataforma-mobil.png" alt="Platform amb Sprites, Waypoints i els tres punts assignats al component Platform" style="width: 95%; max-width: 1000px">
-</center>
-<br/>
 
 ## Platform.cs
 
@@ -170,6 +165,13 @@ public class Platform : MonoBehaviour
 2. A **Points**, posa Size `3` i arrossega Point0, Point1 i Point2 en aquest ordre.
 3. Posa **Speed = 2** i **Wait At Point = 0**. En començar, la plataforma es col·loca a Point0 i recorre els punts d'anada i tornada.
 4. Els waypoints han de ser dins de **Platform > Waypoints**, germans de Sprites i no fills seus: si es moguessin amb la plataforma, el destí també fugiria.
+
+Amb Play aturat, els sprites de la plataforma continuen a l'origen (0, 0), lluny dels punts: és normal. En prémer Play salten a Point0.
+
+<center>
+<img src="./assets/revisio-plataforma-mobil.png" alt="Platform seleccionat amb Sprites i Waypoints a Hierarchy i, a l'Inspector, Platform Body, els tres punts, Speed 2 i Wait At Point 0" style="width: 90%; max-width: 1000px">
+</center>
+<br/>
 
 Movem el cos cinemàtic amb **MovePosition** a FixedUpdate. **SurfaceVelocity** és el desplaçament previst durant aquest pas dividit pel temps del pas. L'ordre `-200` el calcula abans de PlayerJump (`-100`) i Player (ordre normal).
 

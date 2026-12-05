@@ -15,7 +15,7 @@ El crearem arrossegant un **Sprite** de personatge a l'escena. Busca l'asset **"
 Arrossega'l a la vista **Scene**, damunt del terra pintat, i anomena'l **Player**. A Hierarchy ha de quedar a l'arrel de l'escena, al mateix nivell que Grid i Main Camera: no el deixis anar sobre Grid ni Ground, perquè en quedaria fill. Per al nivell de comprovació, posa **Position = (-6, -1.5, 0)** i **Scale = (1, 1, 1)**. Al full Player conserva **PPU = 16**; a Sprite Renderer posa **Order in Layer = 10**.
 
 <center>
-<img src="./assets/player-new.png" style="width: 90%; max-width: 400px">
+<img src="./assets/player-new.png" alt="Player a l'arrel de Hierarchy i damunt del terra a Scene" style="width: 90%; max-width: 400px">
 </center>
 <br/>
 
@@ -35,7 +35,7 @@ Al **Rigidbody2D**, defineix:
 
 
 <center>
-<img src="./assets/player-gravity2.png" style="width: 90%; max-width: 400px">
+<img src="./assets/player-gravity2.png" alt="Rigidbody 2D amb Gravity Scale 2, Interpolate i Freeze Rotation Z" style="width: 90%; max-width: 400px">
 </center>
 <br/>
 
@@ -45,7 +45,7 @@ Edita la caixa de col·lisió del personatge, amb el botó de **Edit Collider**:
 - Comprova visualment que la caixa cobreix el cos i arriba als peus.
 
 <center>
-<img src="./assets/player-editcollider.png" style="width: 90%; max-width: 400px">
+<img src="./assets/player-editcollider.png" alt="Box Collider 2D de Player amb Size (0.65, 0.9), Offset (0, -0.02) i Edge Radius 0.03" style="width: 90%; max-width: 400px">
 </center>
 <br/>
 
@@ -65,13 +65,18 @@ La caixa visible i el collider no han de coincidir exactament. Ajusta el collide
 2. A **Assets**, fes clic dret > **Create > Input Actions** i anomena el recurs **Controls**. No facis servir l'arxiu InputSystem_Actions que porta la plantilla: crearem el nostre. Obre'l amb doble clic.
 3. Crea un **Action Map** anomenat **Gameplay**.
 4. Dins seu, crea **Move**, amb **Action Type = Value** i **Control Type = Vector2**. Prem el **+** de l'acció i escull **Add Up\Down\Left\Right Composite**: Up `W`, Down `S`, Left `A`, Right `D`. Afegeix un segon composite igual per a les quatre fletxes.
-5. Crea **Jump**, amb **Action Type = Button**, i un binding **Space**. A **Interactions**, afegeix **Press** i posa **Trigger Behavior = Press And Release**. Amb **Send Messages**, aquesta opció fa arribar tant la pulsació com l'alliberament; el salt bàsic ignora l'alliberament i el capítol 11 el farà servir per al salt curt. Desa l'asset amb **Save Asset**.
+5. Crea **Jump**, amb **Action Type = Button**, i un binding **Space**. Amb l'acció **Jump** seleccionada (no el binding Space), a **Interactions** prem **+**, afegeix **Press** i posa **Trigger Behavior = Press And Release**. Amb **Send Messages**, aquesta opció fa arribar tant la pulsació com l'alliberament; el salt bàsic ignora l'alliberament i el capítol 11 el farà servir per al salt curt. Desa l'asset amb **Save Asset**.
 6. Selecciona Player i afegeix **Player Input**. Arrossega Controls al camp **Actions**, escull **Default Map = Gameplay** i **Behavior = Send Messages**. Per a aquest primer exemple de teclat no cal crear Control Schemes.
 
 `Move` cridarà `OnMove` i `Jump` cridarà `OnJump` als components del mateix objecte Player. Afegir PlayerInput sense assignar aquestes accions no configura els controls.
 
 <center>
 <img src="./assets/revisio-input-actions.png" alt="Accions Move i Jump al mapa Gameplay" style="width: 90%; max-width: 700px">
+</center>
+<br/>
+
+<center>
+<img src="./assets/revisio-input-jump.png" alt="Acció Jump seleccionada: Action Type Button i interacció Press amb Trigger Behavior Press And Release" style="width: 90%; max-width: 700px">
 </center>
 <br/>
 

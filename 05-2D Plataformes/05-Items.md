@@ -11,7 +11,7 @@ Als *"Assets"*, des de la carpeta:
 Desplega **Coins** i arrossega **Bronze 0** cap a l'escena.
 
 <center>
-<img src="./assets/items-dragcoin.png" style="width: 90%; max-width: 600px">
+<img src="./assets/items-dragcoin.png" alt="Bronze 0 acabat d'arrossegar: apareix a Hierarchy i a Scene" style="width: 90%; max-width: 600px">
 </center>
 <br/>
 
@@ -42,7 +42,7 @@ Afegeix un component **Circle Collider 2D** a l'objecte **Coin**.
 Activa l'opció **Is Trigger** del Circle Collider 2D i posa **Radius = 0.3** i **Offset = (0, 0)**. Fes-ho ara, abans de crear el prefab, perquè totes les monedes ho heretin.
 
 <center>
-<img src="./assets/items-coincollider.png" style="width: 90%; max-width: 600px">
+<img src="./assets/items-coincollider.png" alt="Circle Collider 2D de Coin amb Is Trigger activat i Radius 0.3" style="width: 90%; max-width: 600px">
 </center>
 <br/>
 
@@ -79,7 +79,7 @@ Els **Prefabs** són objectes predefinits que podem copiar moltes vegades, i si 
 Arrossega l'objecte **Coin** de Hierarchy a la carpeta **Assets/Prefabs**.
 
 <center>
-<img src="./assets/items-prefabs.png" style="width: 90%; max-width: 500px">
+<img src="./assets/items-prefabs.png" alt="Prefab Coin a Assets/Prefabs i la Coin de Hierarchy en blau" style="width: 90%; max-width: 500px">
 </center>
 <br/>
 
@@ -90,11 +90,11 @@ A Hierarchy, fes clic dret > **Create Empty** i anomena el nou objecte **Coins**
 Esborra de l'escena la Coin original. Després arrossega el prefab **Coin** des d'Assets/Prefabs a dins de **Coins** cinc vegades.
 
 <center>
-<img src="./assets/items-list.png" style="width: 90%; max-width: 500px">
+<img src="./assets/items-list.png" alt="Cinc instàncies de Coin dins de Coins, ja repartides pel nivell" style="width: 90%; max-width: 700px">
 </center>
 <br/>
 
-Per al nivell de comprovació, posa les cinc monedes a **(-8, -1.3)**, **(-3, 0.65)**, **(3, 2.65)**, **(11, 0.65)** i **(24, -1.3)**, totes amb Z = 0. Deixa Coins a posició zero i escala u. Al full Coins conserva PPU = 16. Les monedes sobre plataformes queden una mica per damunt de la superfície perquè les puguis recollir caminant-hi.
+La captura mostra el resultat final, amb les monedes ja repartides. Per al nivell de comprovació, posa les cinc monedes a **(-8, -1.3)**, **(-3, 0.65)**, **(3, 2.65)**, **(11, 0.65)** i **(24, -1.3)**, totes amb Z = 0. Deixa Coins a posició zero i escala u. Al full Coins conserva PPU = 16. Les monedes sobre plataformes queden una mica per damunt de la superfície perquè les puguis recollir caminant-hi.
 
 Comprova que pots recollir-les totes abans d'afegir trampes. No posis una moneda fora de l'abast del salt.
 

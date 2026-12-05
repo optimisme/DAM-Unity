@@ -17,17 +17,17 @@ Obre la finestra d'animacions:
 </center>
 <br/>
 
-Arrossega la pestanya **Animation** dins de l'editor per tenir-la a mà.
+Arrossega la pestanya **Animation** dins de l'editor per tenir-la a mà, per exemple sota la vista Scene:
 
 <center>
-<img src="./assets/animations-dragwindow.png" style="width: 90%; max-width: 400px">
+<img src="./assets/animations-dragwindow.png" alt="Editor amb la finestra Animation acoblada sota la vista Scene" style="width: 90%; max-width: 400px">
 </center>
 <br/>
 
 Selecciona el personatge "Player" i apreta el botó **"Create"** de la finestra d'animacions.
 
 <center>
-<img src="./assets/animations-create.png" style="width: 90%; max-width: 400px">
+<img src="./assets/animations-create.png" alt="Player seleccionat a Hierarchy i botó Create a la finestra Animation" style="width: 90%; max-width: 400px">
 </center>
 <br/>
 
@@ -47,7 +47,7 @@ Abans de col·locar fotogrames, obre el menú **⋮** de la finestra Animation, 
 Comprova que el component **Animator** de Player està activat (casella marcada).
 
 <center>
-<img src="./assets/animations-check.png" style="width: 90%; max-width: 400px">
+<img src="./assets/animations-check.png" alt="Clip PlayerIdle amb les tres claus i component Animator activat a l'Inspector" style="width: 90%; max-width: 400px">
 </center>
 <br/>
 
